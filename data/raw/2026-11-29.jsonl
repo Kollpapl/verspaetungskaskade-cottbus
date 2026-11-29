@@ -45,3 +45,4 @@
 {"snapshot_time": "2026-11-29T22:00:51.713056+00:00", "feed_timestamp": 1795989632, "total_entities_in_feed": 7169, "route_id": "13108_700", "trips": []}
 {"snapshot_time": "2026-11-29T22:30:45.991611+00:00", "feed_timestamp": 1795991417, "total_entities_in_feed": 7108, "route_id": "13108_700", "trips": []}
 {"snapshot_time": "2026-11-29T23:00:57.897249+00:00", "feed_timestamp": 1795993039, "total_entities_in_feed": 7062, "route_id": "13108_700", "trips": []}
+{"snapshot_time": "2026-11-29T23:30:51.260003+00:00", "feed_timestamp": 1794608176, "total_entities_in_feed": 0, "route_id": "13108_700", "trips": []}
